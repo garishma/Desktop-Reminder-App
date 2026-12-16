@@ -1,0 +1,26 @@
+{
+  "sound_enabled": true,
+  "auto_start": false,
+  "reminders": [
+    {
+      "id": "water01",
+      "name": "Drink water",
+      "message": "Time to drink some water.",
+      "hours": 1,
+      "minutes": 0,
+      "pose": "water",
+      "color": "Blue",
+      "enabled": true
+    },
+    {
+      "id": "stand01",
+      "name": "Stand up",
+      "message": "Time to stand up and move for a few minutes.",
+      "hours": 2,
+      "minutes": 0,
+      "pose": "stand",
+      "color": "Green",
+      "enabled": true
+    }
+  ]
+}
